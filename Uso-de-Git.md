@@ -1,4 +1,5 @@
 # Conociendo uso de Git 
+![](https://raw.githubusercontent.com/Jhoselin826/programacion-1920/master/Loja.jpg)
 ## Listado de Comandos Principales
 * git clone [dirección del repositorio]
   -Poner la dirección del repositorio
