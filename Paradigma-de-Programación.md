@@ -7,6 +7,28 @@ Un paradigma de programación es un marco conceptual, un conjunto de ideas que d
 * Las formas válidas de combinarlas.
 Los distintos lenguajes de programación proveen implantaciones para las herramientas conceptuales descritas por los paradigmas. Existen lenguajes que se concentran en las ideas de un único paradigma así como hay otros que permiten la combinación de ideas provenientes de distintos paradigmas.
 ### Tipos de Paradigmas
+**Paradigma Funcional**
+* La computación se realiza mediante la elevación de expresiones
+* Definición de funciones
+* Funciones como datos primitivos
+* Valores sin efectos laterales, no existe la asignación
+* Programación declarativa
+* Utiliza lenguaje:LISP, Scheme, Haskell, Scala
+**Paradigma Lógico**
+* Definición de reglas
+* Unificación como elemnto de computación
+* Programación declarativa
+* Utiliza lenguajes:Prolog, Mercury,Oz
+**Paradigma Imperativo**
+* Definición de procedimientos
+* Definición de tipos de datos
+* Chequeo de tipos en tiempo de compilación
+* Cambio de estado de variable
+* Pasos de ejcución de un proceso
+**Paradigma Orientado a objetos**
+* Definición de clases y herencias
+* Objetos como abstracción de datos y procedimientos
+* Polimorfismo y chequeo de tipos en tiempo de ejecución
 #### Características de los Paradigmas de Programación
 
 
