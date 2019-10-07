@@ -32,7 +32,6 @@ Los distintos lenguajes de programación proveen implantaciones para las herrami
 * Definición de clases y herencias
 * Objetos como abstracción de datos y procedimientos
 * Polimorfismo y chequeo de tipos en tiempo de ejecución
-#### Características de los Paradigmas de Programación
 
 
 
