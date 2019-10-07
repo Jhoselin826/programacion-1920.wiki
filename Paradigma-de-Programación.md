@@ -15,4 +15,4 @@ http://wiki.uqbar.org/wiki/articles/paradigma-de-programacion.html
 https://ed.team/blog/paradigmas-de-programacion
 https://www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
 http://www.dccia.ua.es/dccia/inf/asignaturas/LPP/2010-2011/clases-cristina/s2.pdf
-http://desarrollo--software.blogspot.com/2013/01/caracteristicas-de-los-paradigmas-de.html
+
