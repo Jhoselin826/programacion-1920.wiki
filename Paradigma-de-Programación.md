@@ -14,17 +14,20 @@ Los distintos lenguajes de programación proveen implantaciones para las herrami
 * Valores sin efectos laterales, no existe la asignación
 * Programación declarativa
 * Utiliza lenguaje:LISP, Scheme, Haskell, Scala
+
 **Paradigma Lógico**
 * Definición de reglas
 * Unificación como elemnto de computación
 * Programación declarativa
 * Utiliza lenguajes:Prolog, Mercury,Oz
+
 **Paradigma Imperativo**
 * Definición de procedimientos
 * Definición de tipos de datos
 * Chequeo de tipos en tiempo de compilación
 * Cambio de estado de variable
 * Pasos de ejcución de un proceso
+
 **Paradigma Orientado a objetos**
 * Definición de clases y herencias
 * Objetos como abstracción de datos y procedimientos
