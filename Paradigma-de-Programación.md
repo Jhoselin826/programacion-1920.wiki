@@ -26,7 +26,7 @@ Los distintos lenguajes de programación proveen implantaciones para las herrami
 * Definición de tipos de datos
 * Chequeo de tipos en tiempo de compilación
 * Cambio de estado de variable
-* Pasos de ejcución de un proceso
+* Pasos de ejecución de un proceso
 
 **Paradigma Orientado a objetos**
 * Definición de clases y herencias
