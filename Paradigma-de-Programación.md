@@ -35,8 +35,7 @@ Los distintos lenguajes de programación proveen implantaciones para las herrami
 
 
 
-http://wiki.uqbar.org/wiki/articles/paradigma-de-programacion.html
-https://ed.team/blog/paradigmas-de-programacion
-https://www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
-http://www.dccia.ua.es/dccia/inf/asignaturas/LPP/2010-2011/clases-cristina/s2.pdf
+Uqbar(2019) Uqbar Foundation. Recuperado de: http://wiki.uqbar.org/wiki/articles/paradigma-de-programacion.html
+
+Departamento de Informatica(2012-2013) Paradigma de Programación. Recuperado de: infor.uva.es/~cvaca/asigs/docpar/intro.pdf
 
