@@ -255,6 +255,9 @@ if not(a and b):
    "o la variable 'b' NO es VERDADERA."
 else:
    print "Las variables 'a' y 'b' son VERDADERAS."
+
 Recuperado de: https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion3/operadores_aritmeticos.html
+
 Recuperado de: https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion4/operadores_logicos.html
+
 recuperado de: https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion3/operadores_relacionales.html
